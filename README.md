@@ -90,6 +90,6 @@ Metindeki `|`, `\` ve satır sonları kaçış karakterleriyle (`\p`, `\\`, `\n`
 
 ## Öğrenci
 
-- **Ad Soyad:** _Adınız Soyadınız_
-- **Öğrenci No:** _Numaranız_
+- **Ad Soyad:** Zübeyir Aslan
+- **Öğrenci No:** 240541099
 - **Ders:** Nesne Tabanlı Programlama (YMH 219)
